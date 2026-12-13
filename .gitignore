@@ -1,0 +1,16 @@
+# Visual Studio / .NET output and local settings
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+*.cache
+*.userosscache
+*.sln.docstates
+# Local databases, backups, exported passenger data and environment files
+*.mdf
+*.ldf
+*.bak
+*.log
+.env
+BoardingPasses/
